@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GERZIX — Каталог</title>
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="custom.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar navbar-expand-md navbar-dark py-3" aria-label="Основная навигация">
+            <div class="container">
+                <a class="navbar-brand logo" href="index.html">GER<span>ZIX</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto gap-md-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="catalog.html" aria-current="page">Каталог</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="product.html">Товар</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="order.html">Заказ</a>
+                    </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="container py-5">
+            <h1 class="display-5 fw-bold mb-2">Каталог товаров</h1>
+            <p class="text-body-secondary mb-4">Подбери подходящую игровую периферию.</p>
+            <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 product-card">
+                            <div class="product-visual " role="img" aria-label="GERZIX Pulse"><span class="device device--headphones" aria-hidden="true"></span></div>
+                            <span class="badge text-bg-danger product-tag">Популярное</span>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">GERZIX Pulse</h3>
+                                <p class="card-text text-body-secondary">Игровые наушники с микрофоном и мягкими амбушюрами.</p>
+                                <p class="price mt-auto mb-3">4 990 ₽</p>
+                                <a class="btn btn-primary" href="product.html?id=pulse">Подробнее</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 product-card">
+                            <div class="product-visual " role="img" aria-label="GERZIX Strike"><span class="device device--mouse" aria-hidden="true"></span></div>
+                            
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">GERZIX Strike</h3>
+                                <p class="card-text text-body-secondary">Проводная мышь с регулируемой чувствительностью до 8000 DPI.</p>
+                                <p class="price mt-auto mb-3">2 490 ₽</p>
+                                <a class="btn btn-primary" href="product.html?id=strike">Подробнее</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 product-card">
+                            <div class="product-visual " role="img" aria-label="GERZIX Core"><span class="device device--keyboard" aria-hidden="true"></span></div>
+                            
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">GERZIX Core</h3>
+                                <p class="card-text text-body-secondary">Механическая клавиатура с красной подсветкой и 87 клавишами.</p>
+                                <p class="price mt-auto mb-3">5 990 ₽</p>
+                                <a class="btn btn-primary" href="product.html?id=core">Подробнее</a>
+                            </div>
+                        </article>
+                    </div>
+            </div>
+        </section>
+        <section class="container pb-5">
+            <h2 class="h3 fw-bold mb-3">Сравнение товаров</h2>
+            <div class="table-responsive">
+                <table class="table table-dark table-striped table-hover align-middle">
+                    <thead><tr><th scope="col">Характеристика</th><th scope="col">Pulse</th><th scope="col">Strike</th><th scope="col">Core</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Тип</th><td>Наушники</td><td>Мышь</td><td>Клавиатура</td></tr>
+                        <tr><th scope="row">Подключение</th><td>USB</td><td>USB</td><td>USB</td></tr>
+                        <tr><th scope="row">Особенность</th><td>Микрофон</td><td>8000 DPI</td><td>87 клавиш</td></tr>
+                        <tr><th scope="row">Цена</th><td>4 990 ₽</td><td>2 490 ₽</td><td>5 990 ₽</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer py-4 mt-auto">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <span>© 2026 GERZIX. Учебный проект.</span>
+            <a href="catalog.html" class="link-light text-decoration-none">Каталог</a>
+        </div>
+    </footer>
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>

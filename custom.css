@@ -1,0 +1,70 @@
+/* Собственные стили подключаются после Bootstrap. */
+:root {
+    --main-color: #e50924;
+    --accent-color: #ff4b60;
+    --panel-color: #18181d;
+    --background-color: #0c0c0f;
+}
+
+[data-bs-theme="dark"] {
+    --bs-body-bg: var(--background-color);
+    --bs-body-color: #f5f5f5;
+    --bs-secondary-color: #b6b6c0;
+    --bs-border-color: #393941;
+    --bs-link-color: #ff7888;
+    --bs-link-hover-color: #ffb1ba;
+}
+
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+.site-header, .site-footer { background: #08080b; border-color: #393941; }
+.site-header { border-bottom: 1px solid #393941; }
+.site-footer { border-top: 1px solid #393941; color: #b6b6c0; }
+.logo { font-size: 30px; font-weight: 900; letter-spacing: 3px; }
+.logo span, .accent { color: var(--accent-color); }
+.navbar .nav-link { font-weight: 600; }
+.navbar .nav-link.active, .navbar .nav-link:hover { color: var(--accent-color); }
+
+.btn-primary {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--main-color);
+    --bs-btn-border-color: var(--main-color);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #bc081f;
+    --bs-btn-hover-border-color: #bc081f;
+    --bs-btn-active-bg: #a1061a;
+    --bs-btn-active-border-color: #a1061a;
+    --bs-btn-disabled-bg: #a1061a;
+    --bs-btn-disabled-border-color: #a1061a;
+    --bs-btn-focus-shadow-rgb: 255, 75, 96;
+}
+.btn:focus-visible, .nav-link:focus-visible { outline: 2px solid #ff9aa7; outline-offset: 3px; }
+.form-control:focus, .form-select:focus { border-color: var(--accent-color); box-shadow: 0 0 0 .25rem #e5092433; }
+.hero { background: radial-gradient(ellipse at 82% 55%, #8a0920 0%, #390b16 35%, #101014 74%); border-bottom: 1px solid #64212d; }
+.card { --bs-card-bg: var(--panel-color); --bs-card-border-radius: 14px; }
+.product-card { position: relative; overflow: hidden; }
+.product-card:hover { border-color: #d54b5e; }
+.product-tag { position: absolute; top: 12px; left: 12px; }
+.price { font-size: 24px; font-weight: 700; }
+.product-visual { min-height: 190px; background: radial-gradient(ellipse, #3c2029, #19191e 70%); display: grid; place-items: center; overflow: hidden; }
+.hero-visual { min-height: 330px; background: transparent; position: relative; }
+.hero-visual::before { content: ""; position: absolute; width: min(80%, 280px); aspect-ratio: 1; border-radius: 50%; border: 1px solid #ef51635e; box-shadow: 0 0 0 20px #e509241a, 0 0 60px #ef183c38; }
+.detail-visual { min-height: 330px; border-radius: 14px; }
+
+/* Иллюстрации техники из первой контрольной работы. */
+.device { position: relative; display: block; color: #ff3151; filter: drop-shadow(0 10px 12px #0009); }
+.device--headphones { width: 122px; height: 132px; border: 14px solid #34343b; border-bottom: 0; border-radius: 70px 70px 24px 24px; box-shadow: inset 0 4px 0 #65656d, 0 -3px 0 #e2344c; }
+.device--headphones::before, .device--headphones::after { content: ""; position: absolute; top: 62px; width: 37px; height: 58px; border: 5px solid #44444c; border-radius: 12px; background: linear-gradient(90deg, #131318, #36363b); box-shadow: inset 0 0 0 2px #e12a46; }
+.device--headphones::before { left: -21px; }
+.device--headphones::after { right: -21px; }
+.device--mouse { width: 82px; height: 127px; border-radius: 44px 44px 35px 35px; border: 3px solid #65656d; background: linear-gradient(145deg,#45454e,#121217 75%); transform: rotate(-17deg); box-shadow: inset 0 -5px 0 #dd1436; }
+.device--mouse::before { content: ""; position: absolute; top: 0; left: 50%; height: 48px; width: 2px; background: #0b0b0d; }
+.device--mouse::after { content: ""; position: absolute; top: 15px; left: calc(50% - 5px); width: 10px; height: 21px; border-radius: 7px; background: #ea2342; }
+.device--keyboard { width: 178px; height: 79px; border: 5px solid #44444b; border-radius: 8px; background: #121218; transform: rotate(-12deg); box-shadow: 0 4px 0 #db1936; overflow: hidden; }
+.device--keyboard::before { content: ""; position: absolute; inset: 5px; background: repeating-linear-gradient(90deg, transparent 0 10px, #15151b 10px 13px), repeating-linear-gradient(0deg,#55555d 0 10px,#1c1c22 10px 13px); border-radius: 2px; }
+.device--keyboard::after { content: ""; position: absolute; bottom: 5px; left: 52px; width: 72px; height: 9px; background: #a82439; border-radius: 2px; }
+.hero-visual .device, .detail-visual .device { scale: 1.65; }
+@media (max-width: 575.98px) {
+    .hero-visual, .detail-visual { min-height: 250px; }
+    .hero-visual .device, .detail-visual .device { scale: 1.25; }
+}
