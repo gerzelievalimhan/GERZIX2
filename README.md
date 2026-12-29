@@ -16,9 +16,9 @@ Bootstrap подключён локально, поэтому для просм�
 - order.html — форма оформления заказа и итоговая стоимость.
 - custom.css — собственные стили, CSS-переменные и оформление GERZIX.
 - shop.js — вывод данных выбранного товара, расчёт стоимости и демонстрационная форма.
-- vendor/bootstrap.min.css — Bootstrap 5.3.3.
-- vendor/bootstrap.bundle.min.js — Bootstrap JS 5.3.3, включая Popper.
-- vendor/LICENSE — лицензия MIT Bootstrap.
+- bootstrap.min.css — Bootstrap 5.3.3.
+- bootstrap.bundle.min.js — Bootstrap JS 5.3.3, включая Popper.
+- BOOTSTRAP-LICENSE.txt — лицензия MIT Bootstrap.
 
 Форма работает в учебном режиме: заказ не отправляется, платежи не обрабатываются. Можно выбрать один товар и перейти к его оформлению.
 
@@ -27,17 +27,17 @@ Bootstrap подключён локально, поэтому для просм�
 На каждой HTML-странице:
 
 ```html
-<link rel="stylesheet" href="vendor/bootstrap.min.css">
+<link rel="stylesheet" href="bootstrap.min.css">
 <link rel="stylesheet" href="custom.css">
 ```
 
 Перед закрывающим тегом body:
 
 ```html
-<script src="vendor/bootstrap.bundle.min.js"></script>
+<script src="bootstrap.bundle.min.js"></script>
 ```
 
-Библиотека сохранена локально. Файл custom.css подключён после Bootstrap, чтобы переопределять его стандартные стили. Например, у .btn-primary красный фирменный цвет вместо синего.
+Библиотека сохранена локально в корне репозитория, отдельно от custom.css, без CDN. Файл custom.css подключён после Bootstrap, чтобы переопределять его стандартные стили. Например, у .btn-primary красный фирменный цвет вместо синего.
 
 ## Что показать на защите
 
@@ -106,7 +106,7 @@ Bootstrap подключён локально, поэтому для просм�
 ## Публикация через GitHub
 
 1. Создать новый публичный репозиторий с названием **kr2-bootstrap-shop**. Не заменять репозиторий контрольной №1.
-2. Распаковать ZIP и загрузить его содержимое в корень репозитория, включая папку vendor со всеми тремя файлами. Не загружать сам архив вместо файлов!
+2. Распаковать ZIP и загрузить его содержимое в корень репозитория, включая bootstrap.min.css, bootstrap.bundle.min.js и BOOTSTRAP-LICENSE.txt. Все файлы лежат в корне, папок нет. Не загружать сам архив вместо файлов!
 3. Нажать Commit changes.
 4. При необходимости открыть Settings → Pages, выбрать Deploy from a branch, ветку main и папку / (root), нажать Save.
 5. Сдать в СДО ссылку на репозиторий.
@@ -115,4 +115,4 @@ Bootstrap подключён локально, поэтому для просм�
 
 После публикации сайт доступен по адресу: https://ВАШ_ЛОГИН.github.io/kr2-bootstrap-shop/
 
-Замените ВАШ_ЛОГИН на имя своего аккаунта GitHub.
+Замените ВАШ_ЛОГИН на имя своего аккаунта GitHub. Для уже созданного репозитория GERZIX2 обновите файлы в нём; повторно создавать репозиторий не требуется.
